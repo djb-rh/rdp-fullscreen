@@ -11,6 +11,9 @@ Nothing here is needed to apply the patch (that is `../apply_patch.py`).
 * `ab_*.py` - build variant ROM sets under /tmp/abx for A/B tests
   (`ab_start.py SEG` starts the car on a chosen segment).
 * `vir_*.py`, `virdsk.py`, `virrom.py` - the Virginia-map experiment (see ../VIR.md).
+* `thunderhill/` - Thunderhill Raceway (East + bypass), a full drivable track built on the
+  VIR method and the one-world compiler, Compact and cockpit (see thunderhill/README.md).
+  Self-contained: run it from its own folder.
 * `lua/` - MAME Lua probes and taps used to reverse the DSP32C / ADSP behaviour.
   `../rd.lua` is the one that is still a tool.
 

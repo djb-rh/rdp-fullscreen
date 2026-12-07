@@ -1,0 +1,12 @@
+# track data and pip list for this folder (the repo whitelist only allows code, json and notes)
+!*.csv
+!requirements.txt
+th_build/
+thc_build/
+drives/
+aerial/
+__pycache__/
+*.html
+*.obj
+*.mtl
+thunderhill_placements.json
